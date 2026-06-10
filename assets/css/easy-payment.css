@@ -1,0 +1,400 @@
+/**
+ * Easy Payment Gateway - Frontend Styles
+ *
+ * Modern, responsive styling for the payment form rendered
+ * by the [easy_payment_form] shortcode.
+ *
+ * @since 1.0.0
+ */
+
+/* ========================================
+   Wrapper & Container
+   ======================================== */
+
+.easy-payment-wrapper {
+	max-width: 480px;
+	margin: 24px auto;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+	font-size: 15px;
+	line-height: 1.5;
+	color: #1a1a2e;
+}
+
+/* ========================================
+   Form Card
+   ======================================== */
+
+.easy-payment-form {
+	background: #ffffff;
+	border: 1px solid #e2e8f0;
+	border-radius: 12px;
+	padding: 28px 24px;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04), 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+/* ========================================
+   Header
+   ======================================== */
+
+.easy-payment-header {
+	text-align: center;
+	margin-bottom: 24px;
+	padding-bottom: 20px;
+	border-bottom: 1px solid #f1f5f9;
+}
+
+.easy-payment-title {
+	font-size: 20px;
+	font-weight: 700;
+	color: #1a1a2e;
+	margin: 0 0 4px 0;
+}
+
+.easy-payment-subtitle {
+	font-size: 13px;
+	color: #94a3b8;
+	margin: 0;
+}
+
+/* ========================================
+   Field Groups
+   ======================================== */
+
+.easy-payment-field-group {
+	margin-bottom: 18px;
+}
+
+.easy-payment-label {
+	display: block;
+	font-size: 13px;
+	font-weight: 600;
+	color: #475569;
+	margin-bottom: 6px;
+}
+
+.easy-payment-required {
+	color: #ef4444;
+	margin-left: 2px;
+}
+
+/* ========================================
+   Input Fields
+   ======================================== */
+
+.easy-payment-input,
+.easy-payment-select {
+	width: 100%;
+	padding: 10px 14px;
+	font-size: 15px;
+	line-height: 1.5;
+	color: #1a1a2e;
+	background-color: #ffffff;
+	border: 1.5px solid #cbd5e1;
+	border-radius: 8px;
+	transition: border-color 0.2s ease, box-shadow 0.2s ease;
+	outline: none;
+	box-sizing: border-box;
+}
+
+.easy-payment-input:focus,
+.easy-payment-select:focus {
+	border-color: #10b981;
+	box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.15);
+}
+
+.easy-payment-input::placeholder {
+	color: #94a3b8;
+}
+
+.easy-payment-input.error,
+.easy-payment-select.error {
+	border-color: #ef4444;
+	box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1);
+}
+
+/* Amount input with currency symbol */
+.easy-payment-input-wrapper {
+	position: relative;
+	display: flex;
+	align-items: center;
+}
+
+.easy-payment-currency-symbol {
+	position: absolute;
+	left: 14px;
+	color: #64748b;
+	font-size: 15px;
+	font-weight: 500;
+	pointer-events: none;
+	z-index: 1;
+}
+
+.easy-payment-input-amount {
+	padding-left: 30px;
+}
+
+/* ========================================
+   Select Dropdown
+   ======================================== */
+
+.easy-payment-select {
+	appearance: none;
+	-webkit-appearance: none;
+	-moz-appearance: none;
+	background-image: url("data:image/svg+xml,%3Csvg width='12' height='8' viewBox='0 0 12 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1L6 6L11 1' stroke='%2364748b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+	background-repeat: no-repeat;
+	background-position: right 14px center;
+	padding-right: 36px;
+	cursor: pointer;
+}
+
+/* ========================================
+   Divider
+   ======================================== */
+
+.easy-payment-divider {
+	display: flex;
+	align-items: center;
+	margin: 20px 0 18px;
+	gap: 12px;
+}
+
+.easy-payment-divider::before,
+.easy-payment-divider::after {
+	content: "";
+	flex: 1;
+	height: 1px;
+	background: #e2e8f0;
+}
+
+.easy-payment-divider span {
+	font-size: 12px;
+	font-weight: 600;
+	color: #94a3b8;
+	text-transform: uppercase;
+	letter-spacing: 0.05em;
+	white-space: nowrap;
+}
+
+/* ========================================
+   Submit Button
+   ======================================== */
+
+.easy-payment-button {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	width: 100%;
+	padding: 12px 24px;
+	font-size: 16px;
+	font-weight: 600;
+	color: #ffffff;
+	background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+	border: none;
+	border-radius: 8px;
+	cursor: pointer;
+	transition: all 0.2s ease;
+	outline: none;
+	box-shadow: 0 1px 3px rgba(16, 185, 129, 0.3);
+}
+
+.easy-payment-button:hover {
+	background: linear-gradient(135deg, #059669 0%, #047857 100%);
+	box-shadow: 0 4px 12px rgba(16, 185, 129, 0.4);
+	transform: translateY(-1px);
+}
+
+.easy-payment-button:active {
+	transform: translateY(0);
+	box-shadow: 0 1px 3px rgba(16, 185, 129, 0.3);
+}
+
+.easy-payment-button:disabled {
+	opacity: 0.65;
+	cursor: not-allowed;
+	transform: none;
+	box-shadow: none;
+}
+
+/* Spinner animation */
+.easy-payment-spinner svg {
+	animation: easy-payment-spin 1s linear infinite;
+}
+
+@keyframes easy-payment-spin {
+	from { transform: rotate(0deg); }
+	to   { transform: rotate(360deg); }
+}
+
+/* ========================================
+   Security Badge
+   ======================================== */
+
+.easy-payment-security {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 6px;
+	margin-top: 16px;
+	color: #94a3b8;
+	font-size: 12px;
+}
+
+.easy-payment-security svg {
+	flex-shrink: 0;
+}
+
+/* ========================================
+   Result / Status Area
+   ======================================== */
+
+.easy-payment-result {
+	background: #ffffff;
+	border: 1px solid #e2e8f0;
+	border-radius: 12px;
+	padding: 28px 24px;
+	text-align: center;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04), 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.easy-payment-result.success {
+	border-color: #a7f3d0;
+	background: #f0fdf4;
+}
+
+.easy-payment-result.error {
+	border-color: #fecaca;
+	background: #fef2f2;
+}
+
+.easy-payment-result-icon {
+	width: 56px;
+	height: 56px;
+	border-radius: 50%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin: 0 auto 16px;
+}
+
+.easy-payment-result.success .easy-payment-result-icon {
+	background: #d1fae5;
+	color: #059669;
+}
+
+.easy-payment-result.error .easy-payment-result-icon {
+	background: #fee2e2;
+	color: #dc2626;
+}
+
+.easy-payment-result-title {
+	font-size: 18px;
+	font-weight: 700;
+	margin: 0 0 8px;
+}
+
+.easy-payment-result.success .easy-payment-result-title {
+	color: #059669;
+}
+
+.easy-payment-result.error .easy-payment-result-title {
+	color: #dc2626;
+}
+
+.easy-payment-result-message {
+	font-size: 14px;
+	color: #64748b;
+	margin: 0 0 4px;
+}
+
+.easy-payment-trx-id {
+	font-size: 13px;
+	color: #94a3b8;
+	margin: 8px 0 20px;
+	font-family: "SF Mono", "Fira Code", "Fira Mono", "Roboto Mono", monospace;
+}
+
+.easy-payment-new-payment {
+	display: inline-block;
+	padding: 8px 20px;
+	font-size: 14px;
+	font-weight: 500;
+	color: #10b981;
+	background: transparent;
+	border: 1.5px solid #10b981;
+	border-radius: 8px;
+	cursor: pointer;
+	transition: all 0.2s ease;
+}
+
+.easy-payment-new-payment:hover {
+	background: #f0fdf4;
+}
+
+/* ========================================
+   Error Banner (Unconfigured)
+   ======================================== */
+
+.easy-payment-error-wrapper {
+	max-width: 480px;
+	margin: 24px auto;
+}
+
+.easy-payment-error {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding: 16px 20px;
+	background: #fef2f2;
+	border: 1px solid #fecaca;
+	border-radius: 8px;
+	color: #dc2626;
+	font-size: 14px;
+}
+
+.easy-payment-error svg {
+	flex-shrink: 0;
+}
+
+.easy-payment-error p {
+	margin: 0;
+}
+
+/* ========================================
+   Field-level Error Message
+   ======================================== */
+
+.easy-payment-field-error {
+	font-size: 12px;
+	color: #ef4444;
+	margin-top: 4px;
+	display: none;
+}
+
+.easy-payment-field-error.visible {
+	display: block;
+}
+
+/* ========================================
+   Responsive
+   ======================================== */
+
+@media (max-width: 540px) {
+	.easy-payment-wrapper {
+		margin: 16px 8px;
+	}
+
+	.easy-payment-form {
+		padding: 20px 16px;
+	}
+
+	.easy-payment-title {
+		font-size: 18px;
+	}
+
+	.easy-payment-button {
+		padding: 11px 20px;
+		font-size: 15px;
+	}
+}
